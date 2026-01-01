@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@plugin 'flowbite/plugin';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--color-primary-50: #f0ffff; /* Very light tint */
+	--color-primary-100: #e0fefb; /* Lightest tint */
+	--color-primary-200: #bafdf4; /* Light teal */
+	--color-primary-300: #7dfccb; /* Medium light teal */
+	--color-primary-400: #38f8b8; /* Medium teal */
+	--color-primary-500: #0ee9c5; /* Base color */
+	--color-primary-600: #02c7ad; /* Medium-dark teal */
+	--color-primary-700: #03a194; /* Darker teal */
+	--color-primary-800: #078585; /* Dark teal */
+	--color-primary-900: #0c6e66; /* Deep teal */
+
+	--color-secondary-50: rgba(214, 32, 89, 0.05); /* Very light tint */
+	--color-secondary-100: rgba(214, 32, 89, 0.1); /* Light tint */
+	--color-secondary-200: rgba(214, 32, 89, 0.2); /* Light tint */
+	--color-secondary-300: rgba(214, 32, 89, 0.3); /* Medium-light tint */
+	--color-secondary-400: #d6205966; /* Medium-light tint */
+	--color-secondary-500: #d6205980; /* Default color */
+	--color-secondary-600: #d6205999; /* Medium-dark tint */
+	--color-secondary-700: rgba(214, 32, 89, 0.7); /* Darker tint */
+	--color-secondary-800: rgba(214, 32, 89, 0.8); /* Darker tint */
+	--color-secondary-900: rgba(214, 32, 89, 0.9); /* Very dark tint */
+}
+
+@source '../../node_modules/flowbite-svelte/dist';
+@source '../../node_modules/flowbite-svelte-icons/dist';
+
+@layer base {
+	/* disable chrome cancel button */
+	input[type='search']::-webkit-search-cancel-button {
+		display: none;
+	}
+}
