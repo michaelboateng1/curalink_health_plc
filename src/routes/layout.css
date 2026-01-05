@@ -25,9 +25,9 @@
 	--color-secondary-400: #d6205966; /* Medium-light tint */
 	--color-secondary-500: #d6205980; /* Default color */
 	--color-secondary-600: #d6205999; /* Medium-dark tint */
-	--color-secondary-700: rgba(214, 32, 89, 0.7); /* Darker tint */
+	--color-secondary-700: #d62059b3; /* Darker tint */
 	--color-secondary-800: rgba(214, 32, 89, 0.8); /* Darker tint */
-	--color-secondary-900: rgba(214, 32, 89, 0.9); /* Very dark tint */
+	--color-secondary-900: #d62059e6; /* Very dark tint */
 }
 
 @source '../../node_modules/flowbite-svelte/dist';
