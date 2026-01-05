@@ -129,13 +129,13 @@
 <div id="wrapper" class=" mx-auto min-h-screen max-w-7xl">
 	<div
 		id="heroSection"
-		class=" absolute top-0 left-0 flex h-full w-full flex-col justify-center p-20 2xl:pl-50"
+		class=" absolute top-0 left-0 flex h-full w-full flex-col justify-center px-5 md:px-10 lg:p-20 2xl:pl-50"
 	>
 		<div bind:this={videoContainer}></div>
 		<div class=" mr-auto place-self-center lg:col-span-8">
 			<HeroHeader
-				h1Class=" max-w-3xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl dark:text-white 2xl:text-8xl 2xl:max-w-5xl"
-				pClass="text-left max-w-2xl mb-6 font-light text-gray-500 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400 sm:px-0 lg:px-0 xl:px-0"
+				h1Class=" max-w-3xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-6xl text-white lg:text-[#101828] 2xl:text-8xl 2xl:max-w-5xl"
+				pClass="text-left max-w-2xl mb-6 font-light lg:text-gray-500 lg:mb-8 md:text-lg lg:text-xl text-gray-400 sm:px-0 lg:px-0 xl:px-0"
 			>
 				{#snippet h1()}<span class="text-[#078585]">Leading</span> the Way in Personalized Healthcare{/snippet}
 				{#snippet paragraph()}Powering Access. Elevating Care. Delivering Confidence in Every Dose.{/snippet}
@@ -145,7 +145,7 @@
 					></a
 				>
 				<a href="/"
-					><Button color="light" size="xl" class="inline-flex items-center justify-center"
+					><Button color="light" size="xl" class="mt-3 inline-flex items-center justify-center"
 						>Our Products</Button
 					></a
 				>
@@ -182,5 +182,11 @@
 
 	.video-fade.show {
 		opacity: 1;
+	}
+
+	@media screen and (max-width: 768px) {
+		#heroSection {
+			background: linear-gradient(90deg, hsla(0, 0%, 0%, 0.9) 30%, hsla(0, 0%, 0%, 0) 100%);
+		}
 	}
 </style>

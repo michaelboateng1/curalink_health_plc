@@ -11,12 +11,10 @@
 			</div>
 		</NavBrand>
 		<div class="flex items-center lg:order-2">
-			<Button href="/" class="ml-2 hidden capitalize sm:block" color="secondary"
-				>Partner with us</Button
-			>
-			<NavHamburger />
+			<Button href="/" class="ml-2 hidden capitalize sm:block" color="secondary">Partner</Button>
+			<NavHamburger class="text-white" />
 		</div>
-		<NavUl class="spayce-y-0 rounded-lg border-2  border-[#03a194] bg-[#078585]">
+		<NavUl class="spayce-y-0 rounded-lg  border-2 border-[#03a194] bg-[#078585]">
 			<NavLi href="/">Home</NavLi>
 			<NavLi href="/">About us</NavLi>
 			<NavLi href="/">Products</NavLi>
@@ -37,11 +35,29 @@
 	}
 
 	:global(nav ul li a:hover) {
-		color: #bafdf4 !important; /* secondary */
+		color: #bafdf4 !important;
 		background-color: transparent !important;
 	}
 
 	:global(nav ul) {
 		padding: 5px 10px !important;
+	}
+
+	@media screen and (max-width: 746px) {
+		:global(nav div div div + div) {
+			background-color: #078585;
+			max-width: 300px;
+			margin: 0 auto;
+			text-align: center;
+			border: 4px solid #03a194;
+		}
+
+		:global(nav ul) {
+			background-color: #078585;
+			max-width: 300px;
+			margin: 0 auto;
+			text-align: center;
+			border: 0px;
+		}
 	}
 </style>
